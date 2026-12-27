@@ -84,7 +84,8 @@ La prueba contiene 14 preguntas respondibles y 6 sin información suficiente.
 | --- | --- |
 | Decisiones correctas | 19/20 (95 %) |
 | Fuente esperada entre los tres fragmentos recuperados | 14/14 (100 %) |
-| Preguntas respondibles contestadas | 13/14 (92,86 %) |
+| Preguntas respondibles contestadas, sin valorar la calidad | 13/14 (92,86 %) |
+| Respuestas completas según revisión manual | 12/14 (85,71 %) |
 | Preguntas sin información rechazadas | 6/6 (100 %) |
 
 En T03, sobre el pago en efectivo, la fuente correcta apareció entre los resultados, pero la similitud de 0,642 quedó por debajo del umbral. El sistema se abstuvo aunque el documento indicaba que no se acepta efectivo.
@@ -94,3 +95,9 @@ En T16, sobre el teléfono de atención, la similitud de 0,693 superó el umbral
 La revisión de las respuestas muestra que T09 indica el plazo de procesamiento del reembolso, que puede diferir del momento en que el dinero llega al cliente. Las métricas de decisión y recuperación no miden automáticamente la exactitud de cada afirmación.
 
 La muestra es pequeña y contiene preguntas cercanas a las de validación. Se conservan las preguntas de prueba y el umbral utilizados para reflejar los resultados obtenidos.
+
+## Versiones y revisión de calidad
+
+`manifiesto_evaluacion.json` registra las huellas SHA-256 de los documentos, preguntas, código, dependencias y resultados, junto con los modelos y parámetros de la configuración local. Se generó después de la evaluación y permite identificar los archivos entregados. No registra credenciales.
+
+`revision_respuestas.md` recoge la revisión manual de los 20 casos. De las 14 preguntas respondibles, 12 recibieron una respuesta completa, una recibió una respuesta parcial (T09) y una fue rechazada (T03). Los 19/20 aciertos de decisión miden si se respondió o se rechazó según correspondía.

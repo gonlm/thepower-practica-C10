@@ -1,0 +1,33 @@
+{
+  "descripcion": "Huella de los archivos entregados y configuración local registrada después de la evaluación.",
+  "configuracion": {
+    "GOOGLE_CLOUD_LOCATION": "global",
+    "GEN_MODEL_ID": "gemini-3.8-flash",
+    "EMBEDDING_MODEL_ID": "gemini-embedding-2",
+    "EMBEDDING_DIMENSIONS": "768",
+    "SIMILITUD_MINIMA": "0.68"
+  },
+  "sha256": {
+    "documentos/ATE-001_atencion.md": "c85102e77f92652540fa9c50cb32aa91892373d371e331715ac65bb891add32f",
+    "documentos/DES-001_descuentos.md": "f412551498f808f86f059a6fae7d7971060993ea8e81cdd520eaae62acbe48b2",
+    "documentos/DEV-001_devoluciones.md": "bf36fba6024203373d9b00c104736330e568a7b88d1fc6073be17a8174d38ef1",
+    "documentos/ENV-001_envios.md": "17a0cb9e0af1d46cc874e532cd31687814557d96542e94a514dd86135c05ebe8",
+    "documentos/GAR-001_garantias.md": "2e45e7d596199713d7a609abe86c2f32aac522398d8c00760452cf36e9c510b3",
+    "documentos/PAG-001_pagos.md": "7e2c6b6f86bc9ca3f2deb6ad9cb96b86d25b77b7bc1c18ef0999801806279894",
+    "documentos/PED-001_seguimiento.md": "105ddb4261af2495e5346e986502608b699b6b72f26aa2d070e5c2a2b798d6db",
+    "documentos/REE-001_reembolsos.md": "78b108e8e9744740ded4bafc299da7f753bc9523474669ea84662b0934ed30e2",
+    "embeddings.py": "c12f23cdbdb854c2d0a77c9416146d54ddfe7607317b4619e33610932d82fe7b",
+    "evaluar.py": "36bb84c80b0dc093d9eaf48f2237b2452e6e49eb5ef41dfecb80388fa19f22de",
+    "generacion.py": "4a22474d5bfa3ef29c21476416d11838893e783175573d925f04a3aff496a050",
+    "ingestar.py": "de02db5ad3c0d27d39e858be91509dfc28343be03931098e72b5b2b3bba00cee",
+    "preguntas_prueba.json": "289d7c4c6a13088a0a133aed6b6c11dcc957e13031e9e15c77cd44d33132aa60",
+    "procesar_documentos.py": "05d8bbcc06a4024fec1fe30388a78008456d0b83c6205978fba02eef164dd3bd",
+    "rag.py": "bd108efb0bdc72a40a8a5f6db3cf67e864ec331259121b43e43858560e10a56a",
+    "recuperacion.py": "a3593eb5f5cb2a0b16b1d572b6026949985f697529a32cbdf55dff77c140f201",
+    "requirements.in": "1186d0d695b27841f552e8d77f83937fdb717bc4103bcc663f7b2582698f0f70",
+    "requirements.txt": "ba0ca0a759a2a05756b790e268c770ec7b0a1940adadb90a6fb6da77179603aa",
+    "resultados_prueba.jsonl": "3a91db1801e5d24320cb948ac8f458b6b26db2df2a8b1cb3816219a3578d8c6c",
+    "schema.sql": "e86cbf1be60fb0c3526a93ed89daf36e65cb027c6938a10eee816bd5d168bdf6",
+    "validacion.py": "2329d22ab1b65aea775fde0728fd35393ceff50a3f4609082fc322370845a250"
+  }
+}
