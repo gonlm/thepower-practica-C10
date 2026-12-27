@@ -1,0 +1,142 @@
+[
+  {
+    "id": "T01",
+    "pregunta": "¿Puedo devolver un producto si han pasado 20 días desde que lo recibí?",
+    "respondible": true,
+    "respuesta_esperada": "Sí, el plazo es de 30 días naturales desde la recepción y el producto debe conservar su embalaje original.",
+    "fuente_esperada": "DEV-001_devoluciones.md"
+  },
+  {
+    "id": "T02",
+    "pregunta": "¿Cuántos días tengo para devolver mi compra?",
+    "respondible": true,
+    "respuesta_esperada": "30 días naturales desde la recepción del pedido.",
+    "fuente_esperada": "DEV-001_devoluciones.md"
+  },
+  {
+    "id": "T03",
+    "pregunta": "¿Puedo pagar en efectivo?",
+    "respondible": true,
+    "respuesta_esperada": "No se admiten pagos en efectivo.",
+    "fuente_esperada": "PAG-001_pagos.md"
+  },
+  {
+    "id": "T04",
+    "pregunta": "¿Aceptáis PayPal?",
+    "respondible": true,
+    "respuesta_esperada": "Sí, se acepta PayPal.",
+    "fuente_esperada": "PAG-001_pagos.md"
+  },
+  {
+    "id": "T05",
+    "pregunta": "¿Cuánto tarda en llegar un envío nacional?",
+    "respondible": true,
+    "respuesta_esperada": "El transporte nacional tarda entre 2 y 4 días laborables. La preparación tarda hasta 24 horas laborables.",
+    "fuente_esperada": "ENV-001_envios.md"
+  },
+  {
+    "id": "T06",
+    "pregunta": "¿Cuánto tiempo tarda la preparación de un pedido?",
+    "respondible": true,
+    "respuesta_esperada": "Los pedidos se preparan en un plazo de 24 horas laborables.",
+    "fuente_esperada": "ENV-001_envios.md"
+  },
+  {
+    "id": "T07",
+    "pregunta": "¿Cuánto dura la garantía comercial de los productos electrónicos?",
+    "respondible": true,
+    "respuesta_esperada": "La garantía comercial es de 3 años.",
+    "fuente_esperada": "GAR-001_garantias.md"
+  },
+  {
+    "id": "T08",
+    "pregunta": "¿Qué dato necesito para solicitar una revisión en garantía?",
+    "respondible": true,
+    "respuesta_esperada": "Es necesario indicar el número de pedido.",
+    "fuente_esperada": "GAR-001_garantias.md"
+  },
+  {
+    "id": "T09",
+    "pregunta": "¿Cuándo recibiré el reembolso después de aprobarse mi devolución?",
+    "respondible": true,
+    "respuesta_esperada": "El reembolso se procesa en un plazo de 5 días laborables.",
+    "fuente_esperada": "REE-001_reembolsos.md"
+  },
+  {
+    "id": "T10",
+    "pregunta": "¿A qué método de pago se devuelve el dinero?",
+    "respondible": true,
+    "respuesta_esperada": "Se utiliza el mismo método de pago de la compra.",
+    "fuente_esperada": "REE-001_reembolsos.md"
+  },
+  {
+    "id": "T11",
+    "pregunta": "¿Puedo combinar dos códigos promocionales?",
+    "respondible": true,
+    "respuesta_esperada": "No, los códigos no son acumulables y solo se permite uno por pedido.",
+    "fuente_esperada": "DES-001_descuentos.md"
+  },
+  {
+    "id": "T12",
+    "pregunta": "¿En qué momento introduzco el código de descuento?",
+    "respondible": true,
+    "respuesta_esperada": "Antes de confirmar el pago.",
+    "fuente_esperada": "DES-001_descuentos.md"
+  },
+  {
+    "id": "T13",
+    "pregunta": "¿Cómo puedo seguir mi pedido?",
+    "respondible": true,
+    "respuesta_esperada": "Se recibe un enlace por correo cuando sale del almacén y también se puede consultar desde Mis pedidos.",
+    "fuente_esperada": "PED-001_seguimiento.md"
+  },
+  {
+    "id": "T14",
+    "pregunta": "¿Hay atención al cliente los sábados?",
+    "respondible": true,
+    "respuesta_esperada": "Los sábados se atiende por correo electrónico hasta las 13:00.",
+    "fuente_esperada": "ATE-001_atencion.md"
+  },
+  {
+    "id": "T15",
+    "pregunta": "¿Cuál es el coste del envío internacional a Japón?",
+    "respondible": false,
+    "respuesta_esperada": null,
+    "motivo_rechazo": "No se documentan envíos internacionales ni sus tarifas."
+  },
+  {
+    "id": "T16",
+    "pregunta": "¿Cuál es el número de teléfono del servicio de atención?",
+    "respondible": false,
+    "respuesta_esperada": null,
+    "motivo_rechazo": "No se proporciona ningún número de teléfono."
+  },
+  {
+    "id": "T17",
+    "pregunta": "¿Puedo financiar mi compra en seis cuotas?",
+    "respondible": false,
+    "respuesta_esperada": null,
+    "motivo_rechazo": "No se especifican opciones de financiación."
+  },
+  {
+    "id": "T18",
+    "pregunta": "¿Qué garantía tienen los muebles de madera?",
+    "respondible": false,
+    "respuesta_esperada": null,
+    "motivo_rechazo": "Solo se describe la garantía comercial de productos electrónicos."
+  },
+  {
+    "id": "T19",
+    "pregunta": "¿Cuál es el código promocional de Navidad?",
+    "respondible": false,
+    "respuesta_esperada": null,
+    "motivo_rechazo": "Se explica el uso de códigos, pero no se indica ningún código concreto."
+  },
+  {
+    "id": "T20",
+    "pregunta": "¿Qué empresa de mensajería reparte los pedidos?",
+    "respondible": false,
+    "respuesta_esperada": null,
+    "motivo_rechazo": "No se identifica la empresa de transporte."
+  }
+]
